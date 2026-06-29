@@ -1,0 +1,12 @@
+*.o
+*.obj
+*.exe
+*.out
+a.out
+*.bin
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.log
+.DS_Store
+Thumbs.db
